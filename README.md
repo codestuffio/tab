@@ -17,6 +17,28 @@ needs an AWS backend:
 
 Tab is not affiliated with or endorsed by Amazon Web Services.
 
+## Status of this fork
+
+As of 2026-12-25, `codestuffio/tab` is a dormant mirror of
+[kayluhb/tab](https://github.com/kayluhb/tab). Development happens upstream.
+
+- Every commit here was written upstream. The fork was created on 2026-10-31 and has had no
+  commits of its own. `main` is at `50ac737`, 5 commits behind upstream `main`.
+- Nothing is deployed or released from this fork, and its workflows have not run here.
+- Issues are disabled here. Report bugs and feature requests at
+  [kayluhb/tab issues](https://github.com/kayluhb/tab/issues), and security issues as
+  [SECURITY.md](SECURITY.md) describes.
+- The rest of this README is upstream's and describes Tab at the commit above. For current
+  build requirements, read upstream's README.
+
+Resuming work here would involve:
+
+1. Fast-forwarding `main` to upstream `main`.
+2. Deciding whether changes go upstream as pull requests to kayluhb/tab or stay in a separate
+   repository. That decision is the owner's and is not recorded in this repository.
+3. Following the build and test steps under [Build and install](#build-and-install) and
+   [Development](#development). They were not run in this pass.
+
 ## Requirements
 
 - macOS with Xcode command line tools and [Homebrew](https://brew.sh)
